@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="UK-based virtual admin and call handling support for electricians, plumbers, gas engineers and hardworking trade businesses.">
+<title>Omnio &amp; Co | Trade Business Support</title>
+<style>
+:root{--navy:#172447;--navy2:#202f56;--orange:#df744d;--orange2:#c85e39;--ink:#20283a;--muted:#647087;--paper:#f6f7fa;--line:#e5e8ef;--white:#fff;--mint:#e9f2ef}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);line-height:1.65;background:#fff}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(229,232,239,.9)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:-.7px;font-size:1.28rem;color:var(--navy)}.brand-mark{width:37px;height:37px;border-radius:11px;background:var(--orange);display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:900}.brand small{display:block;font-size:.61rem;letter-spacing:2px;color:var(--muted);font-weight:700;margin-top:-5px}.navlinks{display:flex;align-items:center;gap:29px;font-size:.91rem;font-weight:650;color:#46516a}.navlinks a:hover{color:var(--orange2)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--orange);color:#fff;padding:12px 19px;border-radius:8px;font-weight:750;font-size:.91rem;box-shadow:0 7px 18px rgba(223,116,77,.18);transition:.2s}.nav-cta:hover,.btn:hover{background:var(--orange2);transform:translateY(-1px)}.menu{display:none;background:none;border:0;font-size:1.5rem;color:var(--navy)}
+.hero{background:radial-gradient(ellipse at 80% 10%,rgba(223,116,77,.14),transparent 36%),linear-gradient(135deg,#f7f8fb 0%,#fff 60%);padding:88px 0 82px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:60px}.eyebrow{display:inline-flex;align-items:center;gap:9px;text-transform:uppercase;letter-spacing:1.7px;font-size:.72rem;font-weight:850;color:var(--orange2)}.eyebrow:before{content:"";width:25px;height:2px;background:var(--orange)}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(2.6rem,5vw,4.6rem);line-height:1.06;letter-spacing:-2.7px;color:var(--navy);margin:17px 0 22px;max-width:670px}h1 em{font-style:normal;color:var(--orange)}.lead{font-size:1.13rem;color:#5b6578;max-width:590px;margin-bottom:29px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;align-items:center}.btn.secondary{background:#fff;color:var(--navy);border:1px solid #d8dce6;box-shadow:none}.btn.secondary:hover{border-color:var(--orange);color:var(--orange2)}.trustline{display:flex;gap:20px;flex-wrap:wrap;margin-top:30px;color:#667087;font-size:.82rem;font-weight:650}.trustline span:before{content:"✓";color:#4e8b77;font-weight:900;margin-right:7px}
+.hero-art{position:relative;min-height:410px;display:grid;place-items:center}.art-panel{width:min(100%,460px);background:#fff;border:1px solid #e8eaf0;border-radius:22px;padding:24px;box-shadow:0 25px 70px rgba(23,36,71,.12);transform:rotate(1.5deg)}.panel-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:23px}.panel-title{font-weight:850;color:var(--navy)}.live{font-size:.7rem;color:#4b8a72;background:#eaf5ef;padding:5px 9px;border-radius:99px;font-weight:800}.call-card{display:flex;gap:13px;align-items:center;background:#f6f7fa;border-radius:12px;padding:14px;margin:11px 0}.avatar{width:39px;height:39px;border-radius:12px;background:#f7ded3;color:#b95b3c;display:grid;place-items:center;font-weight:900}.call-card strong{display:block;font-size:.88rem;color:var(--navy)}.call-card small{color:#798296}.status{margin-left:auto;font-size:.72rem;color:#4e8b77;font-weight:800}.mini-stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:17px}.stat{padding:15px;background:#fff8f4;border-radius:12px}.stat b{display:block;color:var(--navy);font-size:1.35rem}.stat small{color:#7a7180}.float-note{position:absolute;right:-6px;bottom:20px;background:var(--navy);color:white;padding:15px 18px;border-radius:13px;box-shadow:0 15px 35px #17244733;font-size:.82rem;max-width:200px}.float-note b{display:block;font-size:1rem}
+.strip{background:var(--navy);color:#fff;padding:19px 0}.strip-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.strip strong{font-size:.91rem}.tools{display:flex;gap:22px;flex-wrap:wrap;color:#d4d9e6;font-size:.85rem;font-weight:750}
+section{padding:88px 0}.section-head{max-width:680px;margin-bottom:39px}.section-head.center{text-align:center;margin-left:auto;margin-right:auto}.section-head h2{font-size:clamp(2rem,3.5vw,3rem);line-height:1.13;letter-spacing:-1.3px;color:var(--navy);margin:12px 0}.section-head p{color:var(--muted);font-size:1.04rem}.services{background:#fbfbfd}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.service{background:#fff;border:1px solid var(--line);border-radius:15px;padding:24px;transition:.2s}.service:hover{transform:translateY(-4px);box-shadow:0 16px 35px rgba(23,36,71,.07);border-color:#f0c3b1}.service-icon{width:43px;height:43px;border-radius:12px;background:#fff1eb;color:var(--orange2);display:grid;place-items:center;font-size:1.2rem;margin-bottom:18px}.service h3{font-size:1.04rem;line-height:1.3;color:var(--navy);margin-bottom:9px}.service p{font-size:.9rem;color:var(--muted);margin:0}
+.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}.story-box{background:var(--navy);color:#fff;padding:37px;border-radius:18px;position:relative;overflow:hidden}.story-box:after{content:"";position:absolute;width:210px;height:210px;border:1px solid #ffffff24;border-radius:50%;right:-65px;top:-70px;box-shadow:0 0 0 25px #ffffff0b,0 0 0 50px #ffffff08}.story-box .eyebrow{color:#f6b49b}.story-box h2{font-size:2.25rem;line-height:1.12;letter-spacing:-1px;margin:17px 0}.story-box p{color:#d9deea}.story-box .quote{font-size:.9rem;border-top:1px solid #ffffff30;padding-top:18px;margin-top:25px}.story-copy h2{font-size:2rem;color:var(--navy);line-height:1.15;letter-spacing:-1px}.story-copy p{color:var(--muted)}.value-list{list-style:none;padding:0;margin:23px 0 0}.value-list li{padding:12px 0 12px 32px;border-bottom:1px solid var(--line);position:relative;color:#4f5a70}.value-list li:before{content:"✓";position:absolute;left:0;top:12px;color:var(--orange);font-weight:900}
+.process{background:#f7f8fb}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{background:white;border:1px solid var(--line);border-radius:15px;padding:27px}.step-num{font-size:.75rem;letter-spacing:1.5px;color:var(--orange2);font-weight:900}.step h3{color:var(--navy);margin:11px 0 8px}.step p{color:var(--muted);font-size:.93rem;margin:0}.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.why{border-left:3px solid var(--orange);padding:4px 0 4px 18px}.why h3{color:var(--navy);font-size:1rem;margin-bottom:7px}.why p{color:var(--muted);font-size:.91rem;margin:0}
+.faq{background:#fbfbfd}.faq-wrap{max-width:850px;margin:auto}.faq-item{background:#fff;border:1px solid var(--line);border-radius:11px;margin:11px 0;overflow:hidden}.faq-q{width:100%;padding:19px 21px;background:none;border:0;display:flex;justify-content:space-between;gap:15px;text-align:left;color:var(--navy);font:inherit;font-weight:800;cursor:pointer}.faq-q span:last-child{color:var(--orange);font-size:1.2rem}.faq-a{display:none;padding:0 21px 19px;color:var(--muted);font-size:.94rem}.faq-item.open .faq-a{display:block}.faq-item.open .faq-q span:last-child{transform:rotate(45deg)}
+.cta{padding:0 0 88px;background:#fbfbfd}.cta-panel{background:var(--navy);border-radius:19px;padding:42px 48px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:25px}.cta-panel h2{font-size:clamp(1.7rem,3vw,2.45rem);line-height:1.12;margin:0 0 10px;letter-spacing:-.8px}.cta-panel p{color:#d6dceb;margin:0}.cta-panel .btn{white-space:nowrap}
+footer{background:#111b36;color:#c6cede;padding:36px 0}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-brand{color:#fff;font-weight:850;font-size:1.1rem}.footer-note{font-size:.8rem;color:#9faac0}
+@media(max-width:850px){.hero-grid,.split{grid-template-columns:1fr;gap:35px}.hero{padding:65px 0}.hero-art{min-height:360px}.service-grid{grid-template-columns:repeat(2,1fr)}.navlinks{display:none;position:absolute;top:78px;left:0;right:0;background:white;padding:20px 24px 25px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:17px}.navlinks.show{display:flex}.nav-cta{display:none}.menu{display:block}.steps,.why-grid{grid-template-columns:1fr}.cta-panel{align-items:flex-start;flex-direction:column}}
+@media(max-width:560px){.wrap{width:min(100% - 30px,1120px)}section{padding:66px 0}.service-grid{grid-template-columns:1fr}.hero-art{min-height:330px}.art-panel{padding:17px}.float-note{right:0;bottom:0}.cta-panel{padding:30px 24px}.tools{gap:12px}.trustline{gap:10px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#home" aria-label="Omnio and Co home"><span class="brand-mark">O</span><span>omnio &amp; co<small>TRADE BUSINESS SUPPORT</small></span></a>
+  <nav class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About us</a><a href="#how">How it works</a><a href="#faq">FAQs</a></nav>
+  <a class="nav-cta" href="#contact">Book a free call&nbsp; ↗</a>
+  <button class="menu" id="menu" aria-label="Open navigation" aria-expanded="false">☰</button>
+ </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="eyebrow">Your office support partner</span>
+   <h1>Never miss a call—or lose an evening to <em>paperwork.</em></h1>
+   <p class="lead">Dedicated UK call handling and back-office admin built for electricians, plumbers, gas engineers and busy trade businesses. We answer your phone, raise quotes and POs, and send your invoices while you stay on the tools.</p>
+   <div class="hero-actions"><a class="btn" href="#contact">Book a free 15-minute discovery call&nbsp; →</a><a class="btn secondary" href="#how">See how it works</a></div>
+   <div class="trustline"><span>UK-based support</span><span>Built around your trade</span><span>Flexible monthly support</span></div>
+  </div>
+  <div class="hero-art" aria-label="Illustration of a tidy virtual office dashboard">
+   <div class="art-panel">
+    <div class="panel-top"><div class="panel-title">Your business, in hand</div><span class="live">● SUPPORT ACTIVE</span></div>
+    <div class="call-card"><div class="avatar">☎</div><div><strong>Incoming customer call</strong><small>Answered in your company name</small></div><span class="status">Handled ✓</span></div>
+    <div class="call-card"><div class="avatar">✎</div><div><strong>Estimate prepared</strong><small>Branded quote ready to send</small></div><span class="status">Ready ✓</span></div>
+    <div class="call-card"><div class="avatar">▤</div><div><strong>Supplier order tracked</strong><small>Materials matched to the job</small></div><span class="status">Logged ✓</span></div>
+    <div class="mini-stats"><div class="stat"><b>More time</b><small>Back on the tools</small></div><div class="stat"><b>Less admin</b><small>After-hours paperwork</small></div></div>
+   </div>
+   <div class="float-note"><b>One seamless partner.</b> Calls, quotes, POs and invoicing under one roof.</div>
+  </div>
+ </div>
+</section>
+<div class="strip"><div class="wrap strip-inner"><strong>We plug straight into the tools you already use</strong><div class="tools"><span>ServiceM8</span><span>Tradify</span><span>Commusoft</span><span>Fergus</span><span>Xero</span><span>QuickBooks</span></div></div></div>
+<section class="services" id="services">
+ <div class="wrap">
+  <div class="section-head"><span class="eyebrow">Core services</span><h2>Practical support for the busy bits of your business.</h2><p>From the first customer call to the final invoice, we keep the admin moving so you can focus on delivering great work.</p></div>
+  <div class="service-grid">
+   <article class="service"><div class="service-icon">☎</div><h3>Inbound Call Handling &amp; Diary Booking</h3><p>Calls answered professionally in your company name. Urgent callouts are triaged and escalated; routine enquiries are booked directly into your diary.</p></article>
+   <article class="service"><div class="service-icon">✎</div><h3>Quotes, Estimates &amp; Follow-Ups</h3><p>Send a quick voice note or rough site measurements. We turn them into clean, branded quotes and proactively follow up sent estimates.</p></article>
+   <article class="service"><div class="service-icon">▤</div><h3>Purchase Orders &amp; Supplier Admin</h3><p>We raise and track purchase orders, match delivery notes and keep material costs tied to the right job.</p></article>
+   <article class="service"><div class="service-icon">£</div><h3>Invoicing &amp; Payment Chasing</h3><p>Invoices raised when a job is signed off, with polite, firm credit control and overdue invoice reminders.</p></article>
+   <article class="service"><div class="service-icon">✓</div><h3>Certificates, Reminders &amp; Job Management</h3><p>Filing Gas Safety records (CP12s), EICRs and warranties, plus annual service reminders to help bring in repeat work.</p></article>
+   <article class="service"><div class="service-icon">⌘</div><h3>Software &amp; Tools Integration</h3><p>We work inside your existing job and accounting setup, helping keep your processes connected and disruption-free.</p></article>
+  </div>
+ </div>
+</section>
+<section id="about">
+ <div class="wrap split">
+  <div class="story-box"><span class="eyebrow">About Omnio &amp; Co</span><h2>Built to keep great tradespeople on the tools.</h2><p>Omnio &amp; Co is a UK-based virtual admin and call handling partner created specifically for electricians, plumbers, gas engineers and hardworking trade businesses.</p><p class="quote">“We take the paperwork off your plate—so you can get on with the work that matters.”</p></div>
+  <div class="story-copy"><span class="eyebrow">Why we started</span><h2>Good tradespeople shouldn't lose evenings to admin.</h2><p>Skilled tradespeople can spend hours every night typing up quotes, chasing overdue invoices or returning voicemails from customers who have already booked someone else.</p><p>Across the UK, sole traders and growing trade firms can lose jobs simply because they cannot answer the phone while on a ladder, under a floorboard or elbow-deep in a boiler repair.</p><p>Omnio &amp; Co was founded to bridge that gap: giving independent tradespeople and small contracting teams experienced, reliable UK back-office support at a fraction of the cost of an in-house hire.</p>
+   <ul class="value-list"><li><b>We speak trade:</b> We understand emergency callouts, wholesaler POs and compliance paperwork.</li><li><b>We don't just take messages:</b> We qualify jobs, check service areas, book work and help move quotes forward.</li><li><b>One seamless partner:</b> Calls, quotes, purchase orders and invoicing connected under one roof.</li></ul>
+  </div>
+ </div>
+</section>
+<section class="process" id="how">
+ <div class="wrap"><div class="section-head center"><span class="eyebrow">Simple to get started</span><h2>Three steps. Then back to business.</h2><p>A straightforward setup shaped around your trade, your customers and the tools you already use.</p></div>
+  <div class="steps">
+   <article class="step"><span class="step-num">01 / DISCOVER</span><h3>Quick discovery call</h3><p>Tell us about your trade, call volume and the admin tasks slowing you down.</p></article>
+   <article class="step"><span class="step-num">02 / SET UP</span><h3>Simple setup</h3><p>We set up your dedicated call-divert number, learn your pricing rules and connect to your job and accounting software.</p></article>
+   <article class="step"><span class="step-num">03 / GET TIME BACK</span><h3>You stay on the tools</h3><p>We answer your calls, send your quotes, raise your POs and help get your invoices paid.</p></article>
+  </div>
+ </div>
+</section>
+<section>
+ <div class="wrap"><div class="section-head"><span class="eyebrow">The Omnio difference</span><h2>Why trades choose Omnio &amp; Co.</h2></div>
+  <div class="why-grid">
+   <article class="why"><h3>UK-based, trade-savvy support</h3><p>We understand callout fees, emergency triage, wholesaler POs and compliance paperwork.</p></article>
+   <article class="why"><h3>A fraction of a full-time hire</h3><p>Get experienced office support without the cost of wages, National Insurance, holiday pay or office space.</p></article>
+   <article class="why"><h3>Win more work</h3><p>Answering every call live and sending quotes promptly helps you stay ahead of competitors who reply days later.</p></article>
+  </div>
+ </div>
+</section>
+<section class="faq" id="faq">
+ <div class="wrap faq-wrap"><div class="section-head center"><span class="eyebrow">Frequently asked questions</span><h2>Good questions. Straight answers.</h2><p>Here are a few things trade businesses often ask before getting started.</p></div>
+  <div class="faq-item open"><button class="faq-q"><span>Will customers know you're an external team?</span><span>＋</span></button><div class="faq-a">Not at all. Every call is answered in your exact company name using your preferred greeting. We work from your pricing rules, service areas and live diary so callers feel like they are speaking directly to your in-house office.</div></div>
+  <div class="faq-item"><button class="faq-q"><span>Do I need to change my existing business phone number?</span><span>＋</span></button><div class="faq-a">No. You keep your exact mobile or landline number. A dedicated virtual divert number lets you switch call forwarding on when you're on a job, driving or busy—or set it to activate automatically if you don't answer within four rings.</div></div>
+  <div class="faq-item"><button class="faq-q"><span>What happens if a customer rings with an emergency callout?</span><span>＋</span></button><div class="faq-a">During onboarding, we agree your emergency criteria, such as an active water leak, gas smell or total power loss. Urgent calls can be patched straight through to your mobile or escalated as a priority alert.</div></div>
+  <div class="faq-item"><button class="faq-q"><span>What hours do you cover?</span><span>＋</span></button><div class="faq-a">The service outline specifies standard call handling and admin support Monday to Friday, 8:00 AM–6:00 PM, excluding UK bank holidays. Outside these hours, callers can leave a voicemail that is transcribed and emailed to you.</div></div>
+  <div class="faq-item"><button class="faq-q"><span>How do I send details to raise a quote or purchase order?</span><span>＋</span></button><div class="faq-a">Send a quick WhatsApp voice note, a photo of your rough site measurements or an email with the materials list. We turn it into a clean, branded quote or supplier PO, with the service outline targeting same-day turnaround.</div></div>
+  <div class="faq-item"><button class="faq-q"><span>Which trade and accounting software do you work with?</span><span>＋</span></button><div class="faq-a">The supplied service outline lists ServiceM8, Tradify, Commusoft, Fergus, Xero and QuickBooks. If you don't use job management software yet, Omnio &amp; Co can help you get set up.</div></div>
+  <div class="faq-item"><button class="faq-q"><span>Can you handle Gas Safety certificates, EICRs and CIS paperwork?</span><span>＋</span></button><div class="faq-a">Yes. The service outline includes filing Gas Safety certificates (CP12s), EICRs and service records, plus preparing CIS/VAT invoice records for your accountant.</div></div>
+  <div class="faq-item"><button class="faq-q"><span>Am I tied into a long-term contract?</span><span>＋</span></button><div class="faq-a">No. The supplied outline describes rolling monthly packages, with the option to upgrade, downgrade or cancel with 14 days' written notice before the next billing date.</div></div>
+  <div class="faq-item"><button class="faq-q"><span>What happens if I go over my monthly call or admin allowance?</span><span>＋</span></button><div class="faq-a">The outline says usage is tracked and clients are notified when they reach 80% of their monthly allowance. Additional admin time is listed at £36 per hour plus VAT, agreed with you first.</div></div>
+  <div class="faq-item"><button class="faq-q"><span>Is my customer and financial data kept secure?</span><span>＋</span></button><div class="faq-a">The supplied brief states that Omnio &amp; Co is registered with the Information Commissioner's Office (ICO), carries Professional Indemnity and Cyber Liability insurance, and signs a UK GDPR Data Processing Agreement with every client. Logins are managed via encrypted password sharing. Please confirm these details and supporting policies before publishing.</div></div>
+  <div class="faq-item"><button class="faq-q"><span>How quickly can we get started?</span><span>＋</span></button><div class="faq-a">The outline says that once the five-minute online intake form is complete and software logins are connected, a test call and go-live can usually be completed within 48 hours.</div></div>
+ </div>
+</section>
+<section class="cta" id="contact"><div class="wrap"><div class="cta-panel"><div><h2>Ready to get your evenings and weekends back?</h2><p>Let's chat through what's taking up your time and build a flexible support package around your business.</p></div><a class="btn" href="mailto:hello@omnioandco.co.uk?subject=Free%20discovery%20call">Book your free call&nbsp; →</a></div></div></section>
+</main>
+<footer><div class="wrap footer-inner"><div><div class="footer-brand">omnio &amp; co</div><div class="footer-note">Trade business support • UK-based virtual admin</div></div><div class="footer-note">© <span id="year"></span> Omnio &amp; Co. All rights reserved.</div></div></footer>
+<script>
+const menu=document.getElementById('menu'), links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>{const open=links.classList.toggle('show');menu.setAttribute('aria-expanded',open?'true':'false');menu.textContent=open?'×':'☰'});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('show');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}));
+document.querySelectorAll('.faq-q').forEach(q=>q.addEventListener('click',()=>q.parentElement.classList.toggle('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
